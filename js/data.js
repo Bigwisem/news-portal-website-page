@@ -8,7 +8,7 @@ const newsData = [
         category: "education",
         date: "2026-03-10",
         author: "Susmita Neupane",
-        image: "images/award.png",
+        image: "images/Award.png",
         featured: true
     },
     {
